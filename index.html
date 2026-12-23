@@ -5,12 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NYEON STORE</title>
 <link href="https://googleapis.com" rel="stylesheet">
-<link href="https://googleapis.com" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main id="v"></main>
 <nav id="n"></nav>
+<script>
+window.addEventListener('error', e => {
+  const info = e.target?.src ? 'หาไฟล์ไม่เจอ (404): ' + e.target.src : e.message + ' (' + e.filename + ':' + e.lineno + ')';
+  document.getElementById('v').innerHTML += `<p style="color:#ff6b6b;padding:10px;font-family:sans-serif">⚠️ ${info}</p>`;
+}, true);
+</script>
 <script src="data.js"></script>
 <script src="featured.js"></script>
 <script src="ids.js"></script>
